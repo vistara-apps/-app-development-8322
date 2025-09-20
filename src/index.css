@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-app-primary text-white px-6 py-3 rounded-app-md font-medium hover:opacity-90 transition-opacity duration-150;
+  }
+  
+  .btn-secondary {
+    @apply bg-app-surface text-gray-700 px-6 py-3 rounded-app-md font-medium border border-gray-200 hover:bg-gray-50 transition-colors duration-150;
+  }
+  
+  .card {
+    @apply bg-app-surface rounded-app-lg shadow-app-card p-6;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-app-md focus:ring-2 focus:ring-app-primary focus:border-transparent outline-none transition-all duration-150;
+  }
+}
